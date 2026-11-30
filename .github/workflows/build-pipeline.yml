@@ -243,6 +243,9 @@ jobs:
           if [ -n "$FACTORY_BIN" ] && [ -n "$LITTLEFS_BIN" ]; then
             FULL_BIN="${FACTORY_BIN%.factory.bin}.full.bin"
             echo "Generating complete 16MB partition image: ${FULL_BIN}..."
+            if ! python3 -c "import esptool" 2>/dev/null; then
+              /opt/pio-venv/bin/pip install --quiet esptool || pip3 install --quiet esptool
+            fi
             python3 -m esptool --chip esp32s3 merge-bin \
               -o "artifact_output/${FULL_BIN}" \
               --flash-mode dio \

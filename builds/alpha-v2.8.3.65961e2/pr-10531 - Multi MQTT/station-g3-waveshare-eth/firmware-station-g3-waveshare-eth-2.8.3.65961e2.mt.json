@@ -7,23 +7,23 @@
   "files": [
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.elf",
-      "md5": "6cef549081a6878da85c6c3b4ed3ba3e",
+      "md5": "c2d59094ce74af4d95a64b2e1833e40d",
       "bytes": 49190524
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.bin",
-      "md5": "901f83e746bde83b5c1ead60cbd5c6a8",
+      "md5": "c2d4f72f42eabe8ca9cff99eb08a0fc0",
       "bytes": 2390320,
       "part_name": "app0"
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.3.65961e2.factory.bin",
-      "md5": "e194c49a3c9f42dc8d244c96c83be896",
+      "md5": "9f761f7c2cc2891c9e598001433f0965",
       "bytes": 2455856
     },
     {
       "name": "littlefs-station-g3-waveshare-eth-2.8.3.65961e2.bin",
-      "md5": "30dd6412b7fd8073048fb7a8ed71afab",
+      "md5": "05181aad4cc39565d8a52f07f8799342",
       "bytes": 3538944,
       "part_name": "spiffs"
     },

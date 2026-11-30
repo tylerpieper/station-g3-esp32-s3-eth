@@ -1,6 +1,0 @@
-b6585a8c3ede4d562c9d1dec156aa03051d828f048d4f559f0daf5d0d1c06c8d  firmware-station-g3-waveshare-eth-2.8.2.d5f1619.bin
-53267b9fc1cb05d9cf7aea115ff08aaba83712d6f46ab77d85ca17a9bae5d996  firmware-station-g3-waveshare-eth-2.8.2.d5f1619.factory.bin
-9eb4a2168833843f1e59b4bc5a0665b0bf284a5efaf408d7e52a67a6c2043ad1  firmware-station-g3-waveshare-eth-2.8.2.d5f1619.full.bin
-f093f5fafabfaa92f86d0070eecd1b565aa615963226c62e2c974d715546da96  littlefs-station-g3-waveshare-eth-2.8.2.d5f1619.bin
-e054fe3487ede0dcb33b79fdc514f3f3102369fd7e2c3011c8bb62c8797803ef  mt-esp32s3-ota.bin
-865c4623feaeae5ad41a533af478118055d895a45add8a7b1f5a777a7b940d1c  firmware-station-g3-waveshare-eth-2.8.2.d5f1619.mt.json

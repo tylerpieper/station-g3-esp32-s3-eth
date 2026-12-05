@@ -19,6 +19,9 @@ Each release automatically compiles upstream [Meshtastic Firmware](https://githu
 * **Automated Upstream Tracking & GitHub Releases**:
   * Polls [`meshtastic/firmware`](https://github.com/meshtastic/firmware) every 6 hours and publishes ready-to-flash release bundles on the [GitHub Releases](https://github.com/tylerpieper/station-g3-esp32-s3-eth/releases) page and in [`./builds/INDEX.md`](builds/INDEX.md).
 
+> [!NOTE]
+> **Powering via PoE:** To power both the Station G3 baseboard (9V–19V DC via its DC5521 barrel jack or 15V USB-C PD) and the Waveshare ESP32-S3-ETH (fed from the G3's `5V_VSYS` rail through the interposer) over a single Ethernet cable, use an external **12V DC5521 PoE splitter** rather than the Waveshare 5V PoE module. Recommended: [REVODATA 12V 3A (36W) 5.5×2.1mm PoE Splitter](https://a.co/d/07DA2TkF) — plug its 12V DC5521 barrel output into the Station G3 power jack and its RJ45 lead into the Waveshare Ethernet port.
+
 ---
 
 ## 16 MB Flash Partition Table (`default_16MB.csv`)

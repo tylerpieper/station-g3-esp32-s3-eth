@@ -1,4 +1,4 @@
-# Flashing Guide: Station G3 (Waveshare ESP32-S3-ETH) — v2.8.4.24904d0
+# Flashing Guide: Station G3 (Waveshare ESP32-S3-ETH) — v2.8.4.518d1da
 
 This package includes the complete 16 MB partition layout for the **Station G3 + Waveshare ESP32-S3-ETH Interposer**, including the custom **W5500 Wired Ethernet + BLE OTA Bootloader** (`mt-esp32s3-ota.bin` at `app1` / `0x650000`).
 
@@ -8,10 +8,10 @@ This package includes the complete 16 MB partition layout for the **Station G3 +
 
 | Partition | Offset | Size | Binary File | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| `bootloader` / `partitions` / `boot_app0` / `app0` | `0x000000` | `~2.4 MB` | `firmware-station-g3-waveshare-eth-2.8.4.24904d0.factory.bin` | Bootloader, Partition Table, and Primary Meshtastic Firmware (`app0` @ `0x010000`) |
+| `bootloader` / `partitions` / `boot_app0` / `app0` | `0x000000` | `~2.4 MB` | `firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin` | Bootloader, Partition Table, and Primary Meshtastic Firmware (`app0` @ `0x010000`) |
 | `app1` (`ota_1`) | `0x650000` | `6.25 MB` | `mt-esp32s3-ota.bin` | Dedicated **W5500 Ethernet + BLE Unified OTA Bootloader** |
-| `spiffs` | `0xC90000` | `3.375 MB` | `littlefs-station-g3-waveshare-eth-2.8.4.24904d0.bin` | LittleFS Web UI & Filesystem |
-| **Combined Full Image** | `0x000000` | `~16 MB` | `firmware-station-g3-waveshare-eth-2.8.4.24904d0.full.bin` | All-in-one merged image (`0x0` + `0x650000` + `0xC90000`) |
+| `spiffs` | `0xC90000` | `3.375 MB` | `littlefs-station-g3-waveshare-eth-2.8.4.518d1da.bin` | LittleFS Web UI & Filesystem |
+| **Combined Full Image** | `0x000000` | `~16 MB` | `firmware-station-g3-waveshare-eth-2.8.4.518d1da.full.bin` | All-in-one merged image (`0x0` + `0x650000` + `0xC90000`) |
 
 ---
 
@@ -36,12 +36,12 @@ Flashes `factory.bin` (`0x0`), `mt-esp32s3-ota.bin` (`0x650000`), and `littlefs.
 
 ### Linux / macOS
 ```bash
-./device-install.sh -p /dev/ttyACM0 -f firmware-station-g3-waveshare-eth-2.8.4.24904d0.factory.bin
+./device-install.sh -p /dev/ttyACM0 -f firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin
 ```
 
 ### Windows (PowerShell / CMD)
 ```powershell
-.\device-install.bat -p COM3 -f firmware-station-g3-waveshare-eth-2.8.4.24904d0.factory.bin
+.\device-install.bat -p COM3 -f firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin
 ```
 
 ---
@@ -74,8 +74,8 @@ To update only the `app0` firmware (`0x10000`) over USB without erasing NVS conf
 
 ```bash
 # Linux / macOS:
-./device-update.sh -p /dev/ttyACM0 -f firmware-station-g3-waveshare-eth-2.8.4.24904d0.bin
+./device-update.sh -p /dev/ttyACM0 -f firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin
 
 # Windows:
-.\device-update.bat -p COM3 -f firmware-station-g3-waveshare-eth-2.8.4.24904d0.bin
+.\device-update.bat -p COM3 -f firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin
 ```

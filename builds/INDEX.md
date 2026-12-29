@@ -1,6 +1,6 @@
 # Meshtastic Custom Firmware Builds Index
 
-> **Last Pipeline Sync:** `2026-12-27 13:16:43 UTC`  
+> **Last Pipeline Sync:** `2026-12-29 20:53:49 UTC`  
 > **Active Release Folders:** `alpha-v2.8.4.518d1da`, `beta-v2.7.26.54e0d8d`
 
 This directory contains automated, overlay-patched firmware binaries compiled by the CI/CD pipeline.

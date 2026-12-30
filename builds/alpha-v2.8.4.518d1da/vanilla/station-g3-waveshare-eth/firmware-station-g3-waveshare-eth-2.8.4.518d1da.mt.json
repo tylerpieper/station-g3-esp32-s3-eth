@@ -1,35 +1,35 @@
 {
   "version": "2.8.4.518d1da",
-  "build_epoch": 1798502400,
+  "build_epoch": 1798588800,
   "platformioTarget": "station-g3-waveshare-eth",
   "mcu": "esp32s3",
   "repo": "meshtastic/firmware",
   "files": [
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.elf",
-      "md5": "a8b0c5cc8ba23282aa1608d3a2207e35",
+      "md5": "7285a46fbc65bdf58699f42862ac50e0",
       "bytes": 49509252
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin",
-      "md5": "6fce7da0eb44943710fa2ba97164742d",
+      "md5": "5aa1f017363d3cade98e1d5927742b10",
       "bytes": 2401328,
       "part_name": "app0"
     },
     {
       "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin",
-      "md5": "f77a14a67704cd4df48836774da84077",
+      "md5": "2bdba26a2264f2660758c89b2466d3df",
       "bytes": 2466864
     },
     {
       "name": "littlefs-station-g3-waveshare-eth-2.8.4.518d1da.bin",
-      "md5": "301b8957da532c40a61c44cf0ce232c4",
+      "md5": "bdb264e2955a0d84894cf2c128c6bc09",
       "bytes": 3538944,
       "part_name": "spiffs"
     },
     {
       "name": "mt-esp32s3-ota.bin",
-      "md5": "9900635afef364c0e7de8135e8b84946",
+      "md5": "d174e32df3f010ba4a842bf484556f0b",
       "bytes": 476928,
       "part_name": "app1"
     }

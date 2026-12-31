@@ -1,29 +1,29 @@
 {
-  "version": "2.8.4.518d1da",
-  "build_epoch": 1798588800,
+  "version": "2.8.4.f14ced3",
+  "build_epoch": 1798675200,
   "platformioTarget": "station-g3-waveshare-eth",
   "mcu": "esp32s3",
   "repo": "meshtastic/firmware",
   "files": [
     {
-      "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.elf",
-      "md5": "7285a46fbc65bdf58699f42862ac50e0",
-      "bytes": 49509252
+      "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.elf",
+      "md5": "7196357644f834108590a17cd6e472db",
+      "bytes": 49561876
     },
     {
-      "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.bin",
-      "md5": "5aa1f017363d3cade98e1d5927742b10",
-      "bytes": 2401328,
+      "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.bin",
+      "md5": "fb196bc3d741c762d1c6cf4d3dd4ba82",
+      "bytes": 2403664,
       "part_name": "app0"
     },
     {
-      "name": "firmware-station-g3-waveshare-eth-2.8.4.518d1da.factory.bin",
-      "md5": "2bdba26a2264f2660758c89b2466d3df",
-      "bytes": 2466864
+      "name": "firmware-station-g3-waveshare-eth-2.8.4.f14ced3.factory.bin",
+      "md5": "5e5852b475bd2a229af6a81fbf7a1159",
+      "bytes": 2469200
     },
     {
-      "name": "littlefs-station-g3-waveshare-eth-2.8.4.518d1da.bin",
-      "md5": "bdb264e2955a0d84894cf2c128c6bc09",
+      "name": "littlefs-station-g3-waveshare-eth-2.8.4.f14ced3.bin",
+      "md5": "eac8c85f57d1db14d3a2e1c92dc131f2",
       "bytes": 3538944,
       "part_name": "spiffs"
     },
@@ -36,8 +36,8 @@
   ],
   "has_mui": false,
   "has_inkhud": false,
-  "ram_bytes": 100712,
-  "flash_bytes": 2426147,
+  "ram_bytes": 100704,
+  "flash_bytes": 2428487,
   "part": [
     {
       "name": "nvs",
